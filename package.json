@@ -1,0 +1,50 @@
+{
+  "name": "kanagawa-flat",
+  "displayName": "Kanagawa Flat",
+  "description": "A flat, single-background adaptation of the Kanagawa color scheme (Wave, Dragon and Lotus), faithful to the original color roles from rebelot/kanagawa.nvim.",
+  "version": "0.0.3",
+  "publisher": "dabidsillo",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "kanagawa",
+    "flat",
+    "theme",
+    "wave",
+    "dragon",
+    "lotus"
+  ],
+  "galleryBanner": {
+    "color": "#1F1F28",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dabidsillo/kanagawa-flat.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kanagawa Wave Flat",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kanagawa-wave-flat-color-theme.json"
+      },
+      {
+        "label": "Kanagawa Dragon Flat",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kanagawa-dragon-flat-color-theme.json"
+      },
+      {
+        "label": "Kanagawa Lotus Flat",
+        "uiTheme": "vs",
+        "path": "./themes/kanagawa-lotus-flat-color-theme.json"
+      }
+    ]
+  },
+  "icon": "images/kanagawa@2x.png"
+}

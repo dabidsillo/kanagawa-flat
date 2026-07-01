@@ -1,0 +1,19 @@
+{
+  "themes": [
+    {
+      "label": "Kanagawa Wave Flat",
+      "uiTheme": "vs-dark",
+      "path": "./themes/kanagawa-wave-flat-color-theme.json"
+    },
+    {
+      "label": "Kanagawa Dragon Flat",
+      "uiTheme": "vs-dark",
+      "path": "./themes/kanagawa-dragon-flat-color-theme.json"
+    },
+    {
+      "label": "Kanagawa Lotus Flat",
+      "uiTheme": "vs",
+      "path": "./themes/kanagawa-lotus-flat-color-theme.json"
+    }
+  ]
+}
